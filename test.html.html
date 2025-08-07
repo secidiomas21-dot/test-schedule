@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Reserva de Aulas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .tab-button {
+      padding: 10px 20px;
+      margin: 0 10px;
+      cursor: pointer;
+      border: 1px solid #ccc;
+      background-color: #f5f5f5;
+    }
+    .tab-button.active {
+      background-color: #ffe0b2;
+      font-weight: bold;
+    }
+    .form-container {
+      display: none;
+    }
+    .form-container.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h1>Reserve sua Aula</h1>
+
+  <div class="tabs">
+    <button class="tab-button active" onclick="showForm(0)">Segunda - 14h</button>
+    <button class="tab-button" onclick="showForm(1)">Quarta - 16h</button>
+    <button class="tab-button" onclick="showForm(2)">Sexta - 18h</button>
+  </div>
+
+  <div class="form-container active">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf7MD
